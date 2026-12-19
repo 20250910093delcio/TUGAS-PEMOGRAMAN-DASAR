@@ -1,3 +1,4 @@
+
 public class Siswa {
     String nama, nim;
     Siswa() {
